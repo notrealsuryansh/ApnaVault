@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Apna Vault</string>
+    <string name="title_activity_main">Apna Vault</string>
+    <string name="package_name">com.apnavault.app</string>
+    <string name="custom_url_scheme">com.apnavault.app</string>
+</resources>
